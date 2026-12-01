@@ -1,0 +1,5 @@
+flask
+flask-talisman
+flask-limiter
+PyJWT
+python-dotenv
